@@ -10,16 +10,16 @@ public class CategoryMapping {
 
     static {
         GRADE_MAPPING.put("Джуниор", "junior");
-        GRADE_MAPPING.put("Миддл", "middle");
-        GRADE_MAPPING.put("Сениор", "senior");
+        GRADE_MAPPING.put("Мидл", "middle");
+        GRADE_MAPPING.put("Сеньор", "senior");
 
         CATEGORY_MAPPING.put("Языки программирования", "langs");
-        CATEGORY_MAPPING.put("Софт скиллы", "softs");
+        CATEGORY_MAPPING.put("Soft-skills", "softs");
         CATEGORY_MAPPING.put("Мотивация и карьера", "motivation");
         CATEGORY_MAPPING.put("Дизайн", "design");
         CATEGORY_MAPPING.put("Сетевые технологии", "networks");
         CATEGORY_MAPPING.put("Архитектура", "architecture");
-        CATEGORY_MAPPING.put("Алгоритмы и структуры данных", "algo");
+        CATEGORY_MAPPING.put("Алгоритмы и стурктуры данных", "algo");
 
         TYPE_MAPPING.put("Java", "java");
         TYPE_MAPPING.put("Python", "python");
@@ -56,7 +56,7 @@ public class CategoryMapping {
         TYPE_MAPPING.put("Облачные технологии", "cloud");
         TYPE_MAPPING.put("Управление данными", "dataman");
 
-        TYPE_MAPPING.put("Основные структуры данных", "structures");
+        TYPE_MAPPING.put("Основные структуры", "structures");
         TYPE_MAPPING.put("Алгоритмы поиска", "search");
         TYPE_MAPPING.put("Алгоритмы сортировки", "sort");
         TYPE_MAPPING.put("Анализ сложности", "complexity");
